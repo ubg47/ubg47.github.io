@@ -111,7 +111,7 @@ function addLocalBridge() {
 }
 
 bridgeScript = document.createElement('script')
-bridgeScript.src = './playgama-bridge.js'
+bridgeScript.src = '/playgama-bridge.js'
 bridgeScript.onload = initializeBridge
 bridgeScript.onerror = addLocalBridge
 
